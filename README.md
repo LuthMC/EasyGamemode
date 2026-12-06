@@ -1,3 +1,8 @@
+> [!WARNING]
+> **This repository is archived and no longer maintained.**
+
+---
+
 <p align="center">
  <img width="100px" src="https://i.ibb.co/g0SSC0F/icon.png" align="center" alt="Icon" />
  <h2 align="center">EasyGamemode</h2>
